@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Surbhi & Dhruv – Our Love Journey 💗✨</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+
+  <!-- 🌸 Aesthetic Romantic Pink-Red-Lilac Theme -->
+  <style>
+    :root {
+      --bg: #fff5f8;
+      --card: #ffffff;
+      --accent: #ff6b81;
+      --accent-soft: #ffdce3;
+      --text-main: #2b2b2b;
+      --text-soft: #5f5f5f;
+
+      /* Romantic gradients */
+      --grad-hero: linear-gradient(145deg, #ffdde1, #ffd1dc, #ffc2e3);
+      --grad-btn: linear-gradient(135deg, #ff6f91, #ff5678, #ff8aa8);
+      --grad-heart: linear-gradient(135deg, #ff6b81, #ff8fa3);
+      --grad-video: linear-gradient(145deg, #ffdde1, #f3c4fb, #ffc9dd);
+
+      --radius-big: 24px;
+      --radius-small: 999px;
+      --shadow-soft: 0 14px 35px rgba(255, 120, 143, 0.25);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Poppins", sans-serif;
+      background: radial-gradient(circle at top, #ffe4eb, #fff7fa, #ffffff);
+      color: var(--text-main);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+
+    .page {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 24px 16px 48px;
+    }
+
+    /* NAVIGATION */
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 24px;
+    }
+
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 700;
+      font-size: 1.1rem;
+    }
+
+    .heart-logo {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--grad-heart);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      box-shadow: var(--shadow-soft);
+      color: #fff;
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 0.9rem;
+    }
+
+    .nav-links a {
+      padding: 6px 14px;
+      border-radius: 999px;
+      background-color: rgba(255, 255, 255, 0.8);
+      border: 1px solid rgba(255, 120, 150, 0.25);
+      backdrop-filter: blur(6px);
+      transition: all 0.25s ease;
+    }
+
+    .nav-links a:hover {
+      transform: translateY(-1px);
+      background-color: #ffffff;
+      border-color: var(--accent);
+    }
+
+    /* HERO SECTION */
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: 24px;
+      align-items: center;
+      margin-bottom: 40px;
+    }
+
+    .hero-card {
+      background: var(--grad-hero);
+      border-radius: var(--radius-big);
+      padding: 28px 24px;
+      box-shadow: var(--shadow-soft);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.75rem;
+      padding: 6px 12px;
+      border-radius: var(--radius-small);
+      background-color: #ffe0e8;
+      color: #ff4c6f;
+      margin-bottom: 14px;
+      font-weight: 600;
+    }
+
+    .hero-title {
+      font-size: 1.9rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .hero-names {
+      font-size: 1.1rem;
+      margin-bottom: 10px;
+      color: #ff4e6e;
+      font-weight: 600;
+    }
+
+    .hero-text {
+      font-size: 0.95rem;
+      color: var(--text-soft);
+      margin-bottom: 18px;
+    }
+
+    /* BUTTONS */
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .btn-primary {
+      padding: 9px 20px;
+      border-radius: 999px;
+      border: none;
+      background: var(--grad-btn);
+      color: #fff;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 10px 20px rgba(255, 80, 120, 0.4);
+      transition: all 0.25s ease;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px) scale(1.02);
+    }
+
+    .btn-ghost {
+      padding: 8px 18px;
+      border-radius: 999px;
+      border: 1px dashed #ff89a4;
+      background-color: #fff8fa;
+      color: #ff4d75;
+      font-size: 0.85rem;
+      cursor: pointer;
+    }
+
+    .hero-photo-card {
+      border-radius: var(--radius-big);
+      padding: 18px;
+      background: #fff;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .hero-main-img {
+      width: 100%;
+      border-radius: 20px;
+      object-fit: cover;
+      max-height: 340px;
+      box-shadow: 0 10px 30px rgba(255, 140, 160, 0.3);
+    }
+
+    .photo-note {
+      text-align: center;
+      font-size: 0.8rem;
+      margin-top: 6px;
+      color: var(--text-soft);
+    }
+
+    /* SECTIONS */
+    section {
+      margin-bottom: 40px;
+    }
+
+    .section-title {
+      font-size: 1.3rem;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: #ff4d6d;
+    }
+
+    .section-subtitle {
+      color: var(--text-soft);
+      margin-bottom: 16px;
+      font-size: 0.95rem;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: var(--radius-big);
+      padding: 20px;
+      box-shadow: var(--shadow-soft);
+    }
+
+    /* TAGS */
+    .tag {
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      background: #ffe8ed;
+      border: 1px solid #ff99b2;
+      color: #ff4f72;
+    }
+
+    .tag-grid {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    /* TIMELINE */
+    .timeline-item {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 12px;
+    }
+
+    .timeline-dot {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: radial-gradient(circle, #fff, #ff7f96);
+      box-shadow: 0 0 0 4px #ffd6df;
+    }
+
+    .timeline-content {
+      background: #fff4f7;
+      border: 1px solid #ffd3dd;
+      padding: 10px;
+      border-radius: 16px;
+    }
+
+    .timeline-date {
+      font-size: 0.8rem;
+      color: #ff4d6d;
+      text-transform: uppercase;
+    }
+
+    /* GALLERY */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+
+    .gallery-item {
+      background: #ffe8ef;
+      border: 1px dashed #ff8fa4;
+      border-radius: 20px;
+      overflow: hidden;
+    }
+
+    .gallery-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* VIDEO */
+    .video-wrapper {
+      padding: 14px;
+      background: var(--grad-video);
+      border-radius: 20px;
+      box-shadow: 0 20px 40px rgba(255, 100, 140, 0.3);
+    }
+
+    .video-inner video {
+      width: 100%;
+      border-radius: 14px;
+      max-height: 420px;
+    }
+
+    .video-caption {
+      text-align: center;
+      color: #ff4d75;
+      margin-top: 8px;
+      font-size: 0.9rem;
+    }
+
+    /* MESSAGE */
+    .message-sign {
+      color: #ff4d6d;
+      font-weight: 600;
+      margin-top: 10px;
+    }
+
+    /* FOOTER */
+    .footer {
+      margin-top: 24px;
+      text-align: center;
+      font-size: 0.75rem;
+      color: #ff7a9b;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="page">
+
+    <!-- NAV -->
+    <header class="nav">
+      <div class="nav-logo">
+        <div class="heart-logo">❤️</div>
+        <span>Surbhi & Dhruv</span>
+      </div>
+
+      <nav class="nav-links">
+        <a href="journey.html">Journey</a>
+        <a href="#how-we-met">How We Met</a>
+        <a href="#favorites">Favorites</a>
+        <a href="#gallery">Memories</a>
+        <a href="#video">Video</a>
+        <a href="#message">For You</a>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-card">
+        <div class="hero-pill">💞 Since 2025</div>
+        <h1 class="hero-title">Our Little Love Universe</h1>
+        <div class="hero-names">Surbhi 💗 Dhruv</div>
+
+        <p class="hero-text">
+          What started on <b>1st October 2024</b> as a small spark slowly grew into comfort, laughter,
+          deep talks and unexplainable feelings.<br><br>
+          Then came <b>16th February 2025</b> — the day you chose me —  
+          and <b>6th March 2025</b> — the day I chose you back.<br><br>
+          Somewhere in all this… we became <b>forever</b>. 💞
+        </p>
+
+        <div class="hero-actions">
+          <button class="btn-primary" onclick="window.location.href='journey.html'">
+            See Our Journey (Anime)
+          </button>
+
+          <button class="btn-ghost" onclick="scrollToSection('message')">
+            Read My Message
+          </button>
+        </div>
+      </div>
+
+      <div class="hero-photo-card">
+        <img src="hero.jpg" class="hero-main-img" alt="Surbhi & Dhruv" />
+        <div class="photo-note">One picture. Thousands of memories. – Surbhi & Dhruv</div>
+      </div>
+    </section>
+
+    <!-- HOW WE MET -->
+    <section id="how-we-met">
+      <h2 class="section-title">🌸 How It All Started</h2>
+      <p class="section-subtitle">A small beginning on <b>1st October 2024</b> that became everything.</p>
+
+      <div class="card">
+        <p>
+          We didn’t know that <b>1st October 2024</b> would become such an important date for us.
+          That was the day our paths crossed properly, and my life quietly started changing.
+        </p>
+        <p>
+          From that day, our talks became a little more special, our connection a little deeper,
+          and my favourite part of the day slowly became <b>you, Dhruv</b>.
+        </p>
+
+        <div class="tag-grid">
+          <span class="tag">First Meeting</span>
+          <span class="tag">Awkward but cute</span>
+          <span class="tag">Strangers → Something more</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- TIMELINE -->
+    <section id="timeline">
+      <h2 class="section-title">⏳ Our Journey Timeline</h2>
+
+      <div class="card timeline">
+        
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <p class="timeline-date">1 OCT 2024</p>
+            <p><b>The First Meeting</b><br>
+              A quiet beginning of something beautiful.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <p class="timeline-date">LATE NIGHTS</p>
+            <p><b>Talks that never ended</b><br>
+              When hours felt like minutes.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <p class="timeline-date">16 FEB 2025</p>
+            <p><b>The Proposal</b><br>
+              A moment full of nervousness, happiness and love.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <p class="timeline-date">6 MAR 2025</p>
+            <p><b>I Said Yes</b><br>
+              The official beginning of "us".
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FAVORITES -->
+    <section id="favorites">
+      <h2 class="section-title">💞 Our Little Favorites</h2>
+
+      <div class="card">
+        <p><b>Things I Love About You, Dhruv</b></p>
+        <ul>
+          <li>Your way of caring.</li>
+          <li>Your comfort.</li>
+          <li>Your patience with my moods.</li>
+          <li>Your way of choosing me, always.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery">
+      <h2 class="section-title">📸 Memory Gallery</h2>
+
+      <div class="card gallery-grid">
+        <div class="gallery-item"><img src="pic1.jpg" class="gallery-img" /></div>
+        <div class="gallery-item"><img src="pic2.jpg" class="gallery-img" /></div>
+        <div class="gallery-item"><img src="pic3.jpg" class="gallery-img" /></div>
+        <div class="gallery-item"><img src="pic4.jpg" class="gallery-img" /></div>
+        <div class="gallery-item"><img src="pic5.jpg" class="gallery-img" /></div>
+        <div class="gallery-item"><img src="pic6.jpg" class="gallery-img" /></div>
+      </div>
+    </section>
+
+    <!-- VIDEO -->
+    <section id="video">
+      <h2 class="section-title">🎥 Our Little Film</h2>
+
+      <div class="video-wrapper">
+        <div class="video-inner">
+          <video controls>
+            <source src="our-moments.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <div class="video-caption">Press play to relive us 💗</div>
+      </div>
+    </section>
+
+    <!-- MESSAGE -->
+    <section id="message">
+      <h2 class="section-title">💌 A Message For You, Dhruv</h2>
+      <div class="card message">
+        <p>
+          Dhruv, thank you for coming into my life and turning normal days into something I look forward to.
+          From <b>1st October 2024</b> till today, you’ve been my comfort, my safe place, my happiness.
+        </p>
+        <p>
+          No matter what life brings, I still choose you — and I always will.
+        </p>
+
+        <div class="message-sign">– Yours, Surbhi</div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      Made with love. For Dhruv. By Surbhi ♡
+    </footer>
+
+  </div>
+
+  <script>
+    function scrollToSection(id) {
+      document.getElementById(id).scrollIntoView({ behavior: "smooth" });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Our Anime Journey – Surbhi & Dhruv 💗✨</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet"/>
+
+  <style>
+    :root {
+      --subtitle-bg: rgba(0, 0, 0, 0.45);
+      --subtitle-text: #ffffff;
+      --fade-speed: 2s;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: black;
+      font-family: "Poppins", sans-serif;
+      overflow: hidden;
+    }
+
+    /* Fullscreen Slideshow Container */
+    .slideshow {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+    }
+
+    .slides {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    .slide {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0;
+      transition: opacity var(--fade-speed) ease-in-out;
+    }
+
+    .slide.active {
+      opacity: 1;
+    }
+
+    /* Subtitles */
+    .subtitle {
+      position: fixed;
+      bottom: 40px;
+      width: 100%;
+      text-align: center;
+      font-size: 1.3rem;
+      font-weight: 400;
+      padding: 10px 0;
+      background: var(--subtitle-bg);
+      color: var(--subtitle-text);
+      backdrop-filter: blur(4px);
+      border-radius: 8px;
+      margin: auto;
+      max-width: 90%;
+    }
+
+    /* Back Button */
+    .back-btn {
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      padding: 10px 18px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.7);
+      color: #333;
+      font-size: 0.9rem;
+      font-weight: 600;
+      backdrop-filter: blur(6px);
+      cursor: pointer;
+      transition: all .25s ease;
+    }
+
+    .back-btn:hover {
+      background: white;
+      transform: translateY(-2px);
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- BACK TO MAIN PAGE -->
+  <div class="back-btn" onclick="window.location.href='index.html'">⟵ Back</div>
+
+  <!-- MUSIC -->
+  <audio id="bg-music" src="music.mp3" autoplay loop></audio>
+
+  <!-- SLIDESHOW -->
+  <div class="slideshow">
+    <img src="scene1.jpg" class="slide active" />
+    <img src="scene2.jpg" class="slide" />
+    <img src="scene3.jpg" class="slide" />
+    <img src="scene4.jpg" class="slide" />
+  </div>
+
+  <!-- SUBTITLES -->
+  <div class="subtitle" id="subtitle">This is where our story begins…</div>
+
+  <script>
+    const slides = document.querySelectorAll(".slide");
+    const subtitle = document.getElementById("subtitle");
+
+    const captions = [
+      "1st October 2024 — The day everything changed.",
+      "Late-night talks… when hours became minutes.",
+      "16th February 2025 — The day you chose me.",
+      "6th March 2025 — The day I chose you back."
+    ];
+
+    let index = 0;
+
+    function nextSlide() {
+      slides.forEach((slide, i) => {
+        slide.classList.toggle("active", i === index);
+      });
+      subtitle.innerText = captions[index];
+
+      index = (index + 1) % slides.length;
+    }
+
+    setInterval(nextSlide, 5000); // 5 seconds per scene
+  </script>
+
+</body>
+</html>
